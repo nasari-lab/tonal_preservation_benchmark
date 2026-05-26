@@ -1,3 +1,5 @@
+![Nasari Research](hero.png)
+
 # Tonal Preservation Rate
 
 A benchmark for measuring whether speech AI preserves the tonal information that carries meaning in tonal languages. Initial release: Yoruba.
