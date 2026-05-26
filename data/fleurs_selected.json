@@ -1,0 +1,164 @@
+[
+  {
+    "fleurs_id": "634",
+    "wav": "5176174881511120708.wav",
+    "yoruba": "Ọkùnrin náà yíò nílò láti gba ìdájọ́ ní àràọ̀tọ̀ tó bá jẹ́ wípé ó pàdánù kọ́kọ́rọ́ ọkọ̀ rẹ̀ tó sì jẹ́ wípé ọkọ̀ rẹ̀ ló ń gbìyànjú àti já wọ̀.",
+    "trap_word": "ọkọ̀",
+    "trap_meaning": "vehicle",
+    "wrong_reading": {
+      "word": "ọkọ",
+      "meaning": "husband"
+    }
+  },
+  {
+    "fleurs_id": "1496",
+    "wav": "6703392326155502786.wav",
+    "yoruba": "Lóní déédé, owó ikẹ́ẹ̀kẹ́ yíò wà lórí àwọn ètò ẹ̀kọ́ wọ̀nyí.",
+    "trap_word": "kọ́",
+    "trap_meaning": "learn/teach",
+    "wrong_reading": {
+      "word": "kọ",
+      "meaning": "refuse/write"
+    }
+  },
+  {
+    "fleurs_id": "608",
+    "wav": "10023532054945243323.wav",
+    "yoruba": "A ní ìrírí àkókò gẹ́gẹ́ bí ìṣẹ̀lẹ̀ tó ń ṣẹ̀ lẹ́sẹsẹ láti ọjọ́ iwájú wá sí àkókò yìí lọ sẹ́yìn.",
+    "trap_word": "wá",
+    "trap_meaning": "come",
+    "wrong_reading": {
+      "word": "wà",
+      "meaning": "exist"
+    }
+  },
+  {
+    "fleurs_id": "208",
+    "wav": "10282597586857837181.wav",
+    "yoruba": "Ojú ọjọ tí kò dára tó fa ìbọ́lẹ̀ pàjáwìrì náà lótú dínà ìwárí rẹ̀ náà.",
+    "trap_word": "kò",
+    "trap_meaning": "no/negation",
+    "wrong_reading": {
+      "word": "kọ",
+      "meaning": "learn/refuse"
+    }
+  },
+  {
+    "fleurs_id": "933",
+    "wav": "3950031491637528011.wav",
+    "yoruba": "Ìwé ìrìnnà àwọn akẹ́ẹ̀kọ́ má ń ní àlàkalẹ̀ tó dá yàtọ̀ sáwọn arìnrìn afẹ́ lásán àtàwọn ìwé ìrìnnà okoòwò.",
+    "trap_word": "ìwé",
+    "trap_meaning": "book",
+    "wrong_reading": null
+  },
+  {
+    "fleurs_id": "709",
+    "wav": "4417431676383552614.wav",
+    "yoruba": "Wọn tó òkúta s’ẹ́gbẹ́ púpọ̀ ojú ọ̀nà náà àti pé níbi tó gajù okùn onírin pèsè réèlì ọwọ́ fún àtìlẹ́yìn.",
+    "trap_word": "ọwọ́",
+    "trap_meaning": "hand",
+    "wrong_reading": {
+      "word": "owó",
+      "meaning": "money"
+    }
+  },
+  {
+    "fleurs_id": "1435",
+    "wav": "11091506543144753616.wav",
+    "yoruba": "Ọ̀pọ̀lọpọ̀ àwọn kòkòrò ní àǹfàní láti ká ìyẹ́ apá won mọ́ ara.",
+    "trap_word": "apá",
+    "trap_meaning": "arm",
+    "wrong_reading": null
+  },
+  {
+    "fleurs_id": "316",
+    "wav": "2846737353735475294.wav",
+    "yoruba": "Ẹ̀kọ́ ìgbàlódé fẹ̀sùn kàán fún ṣíṣàtẹ̀jáde ìpolówó tó pọ̀ nínu ọkọ̀ akérò láì gba àṣẹ tó sì parọ́ nípa síso pé òhun ní olùkọ́ Èdè gẹ̀ẹ́sì.",
+    "trap_word": "sùn",
+    "trap_meaning": "sleep",
+    "wrong_reading": {
+      "word": "sun",
+      "meaning": "burn"
+    }
+  },
+  {
+    "fleurs_id": "1357",
+    "wav": "207853418684019903.wav",
+    "yoruba": "Àwọn àkíyèsí ayé àtijó lọ́pòlọpọ̀ ìgbà kò ní ìwúlò lónìí, àti wípé wọn wà bi ilé ìkó iṣẹ́ ọnà sí tàbí àyè ikẹẹ̀kọ. .",
+    "trap_word": "ayé",
+    "trap_meaning": "life",
+    "wrong_reading": {
+      "word": "àyè",
+      "meaning": "space"
+    }
+  },
+  {
+    "fleurs_id": "829",
+    "wav": "18008136784441741298.wav",
+    "yoruba": "Ìmọ̀ràn náà gbèrò wípé àwọn arìnrìn-àjò kò ní jalè, kọjá àyè, kópa nínú ọjà lòdì sí òfin, tọrọ, tàbí lọ́ àwọn ènìyàn mìírànlọ́wọ́ gbà fún tí ara ẹni.",
+    "trap_word": "ọjà",
+    "trap_meaning": "market",
+    "wrong_reading": null
+  },
+  {
+    "fleurs_id": "1249",
+    "wav": "15203711893521805815.wav",
+    "yoruba": "Tó bá jẹ́ wípé o ti pè fún ìwé ìrìnnà ojú òfúrufú àti iléègbé fọ́dún 2020 kí wọ́n tó kéde ìsúnsíwájú, o lè wà nípò ẹ̀tàn.",
+    "trap_word": "dún",
+    "trap_meaning": "ring/sound",
+    "wrong_reading": {
+      "word": "dùn",
+      "meaning": "happy"
+    }
+  },
+  {
+    "fleurs_id": "1265",
+    "wav": "15988327464472584969.wav",
+    "yoruba": "Láwọn orílẹ̀èdè tó ti gògè, kò wọ́pọ̀ láti gbọ́ pé wọ́n ń se àríwísí nípa ìpéye omi tàbí pé afára já lulẹ̀.",
+    "trap_word": "gbọ́",
+    "trap_meaning": "hear",
+    "wrong_reading": null
+  },
+  {
+    "fleurs_id": "574",
+    "wav": "1418852335369306337.wav",
+    "yoruba": "Ní àyè àtijọ́, àwọn ọmọ ogun ìjàlọ rìn ní alé wọ́n sí ma dúró láti sùn ní ojú mọmọ.",
+    "trap_word": "sùn",
+    "extra": true
+  },
+  {
+    "fleurs_id": "117",
+    "wav": "12054725871443067675.wav",
+    "yoruba": "Àwọn onímọ̀ sáyẹnsì ti funra sí́ Enceladus gẹ́gẹ́ bí iṣẹ́ rẹ̀, o ṣe e ṣe kí o jẹ orísun fuhn Saturn's icy E ring.",
+    "trap_word": "sun",
+    "extra": true
+  },
+  {
+    "fleurs_id": "1075",
+    "wav": "1709447445907266151.wav",
+    "yoruba": "Àwọn amóhundára pé orísìírísìí, bí o bá sìní ẹ̀dùn, o lè se àgbéwò à ti ra omi nínú ìgò tí wọ́n ti lẹ̀ láti iléeṣẹ́ tó níyì.",
+    "trap_word": "dùn",
+    "extra": true
+  },
+  {
+    "fleurs_id": "235",
+    "wav": "14283189550473814537.wav",
+    "yoruba": "“Gbogbo wa ló yà lẹ́nu,” lohun tí ìyá sọ.",
+    "trap_word": "ìyá",
+    "extra": true
+  },
+  {
+    "fleurs_id": "1452",
+    "wav": "11811360609776047755.wav",
+    "yoruba": "Ọ̀kan lára òpó ẹ̀sìn kìrìsìtíẹ́nì ni pé, ọrọ̀ gbọ́dọ̀ jẹ́ lílò láti fi mún ìyà àti ìṣẹ́ tán nílẹ̀ àti wípé àwọn owó ìjọ wà fún ìdí pàtàki náà.",
+    "trap_word": "owó",
+    "extra": true
+  },
+  {
+    "fleurs_id": "613",
+    "wav": "18230074304907911428.wav",
+    "yoruba": "A má n sába gba orin sílẹ̀ pẹ̀lú àwọn ẹ̀rọ ayára bí àṣá gíga ti a fi n lò láti ṣètò àti po àwọn ìró ohùn pọ̀.",
+    "trap_word": "ohùn",
+    "extra": true
+  }
+]

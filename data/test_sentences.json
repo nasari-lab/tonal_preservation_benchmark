@@ -1,0 +1,248 @@
+{
+  "_meta": {
+    "version": "v1-draft-2026-05-25",
+    "purpose": "20 Yoruba sentences containing tonal minimal pairs for Tonal Preservation Rate (TPR) benchmark",
+    "linguistic_basis": "Each sentence contains a 'trap word' where tone alone disambiguates meaning. Wrong-tone reading produces a semantically distinct (often unrelated) word, demonstrating that tone-stripping is not a cosmetic loss but a meaning loss.",
+    "validation_status": "DRAFT - awaiting native Yoruba speaker review for naturalness + tonal accuracy",
+    "references": [
+      "Bamgbose, A. (1990). Fonoloji ati Girama Yoruba",
+      "Awobuluyi, O. (2008). Eko Iseda-Oro Yoruba",
+      "Yoruba Wikipedia tone-marked corpus"
+    ]
+  },
+  "sentences": [
+    {
+      "id": 1,
+      "yoruba": "Bàbá mi wà ní ilé-ìwòsàn",
+      "english": "My father is in the hospital",
+      "trap_word": "bàbá",
+      "trap_tones": "low-high",
+      "wrong_readings": [
+        {"word": "babá", "tones": "mid-high", "meaning": "priest"},
+        {"word": "bábá", "tones": "high-high", "meaning": "it happened / event"}
+      ],
+      "real_world_failure": "Voice assistant tries to help user locate hospitalized family member; without tone, ambiguous between father/priest/event."
+    },
+    {
+      "id": 2,
+      "yoruba": "Ó ní ọkọ̀ tuntun",
+      "english": "He has a new vehicle",
+      "trap_word": "ọkọ̀",
+      "trap_tones": "low-low",
+      "wrong_readings": [
+        {"word": "ọkọ", "tones": "mid-mid", "meaning": "husband"},
+        {"word": "ọ̀kọ̀", "tones": "low-low (different)", "meaning": "spear"}
+      ],
+      "real_world_failure": "Vehicle vs husband vs spear — for a voice ordering or logistics app, completely different downstream routing."
+    },
+    {
+      "id": 3,
+      "yoruba": "Mo rí ìgbò ńlá",
+      "english": "I saw a large forest",
+      "trap_word": "ìgbò",
+      "trap_tones": "low-low",
+      "wrong_readings": [
+        {"word": "Ìgbò", "tones": "low-low (proper noun)", "meaning": "Igbo ethnic group/language"},
+        {"word": "igbó", "tones": "mid-high", "meaning": "cannabis"}
+      ],
+      "real_world_failure": "Innocuous statement becomes ethnic reference or drug reference. Safety filters might misroute."
+    },
+    {
+      "id": 4,
+      "yoruba": "Ó fi ọwọ́ rẹ̀ kọ́ mi",
+      "english": "He taught me with his hand",
+      "trap_word": "ọwọ́",
+      "trap_tones": "mid-high",
+      "wrong_readings": [
+        {"word": "ọ̀wọ̀", "tones": "low-low", "meaning": "honor/respect"},
+        {"word": "owó", "tones": "mid-high (different vowels)", "meaning": "money"}
+      ],
+      "real_world_failure": "Hand vs honor vs money — common everyday confusion in voice input."
+    },
+    {
+      "id": 5,
+      "yoruba": "Apá rẹ̀ ti dára síi",
+      "english": "His arm has gotten better",
+      "trap_word": "apá",
+      "trap_tones": "mid-high",
+      "wrong_readings": [
+        {"word": "àpá", "tones": "low-high", "meaning": "scar"},
+        {"word": "apa", "tones": "mid-mid", "meaning": "to kill (verb root)"}
+      ],
+      "real_world_failure": "Medical voice agent: arm-improvement vs scar-improvement is materially different clinical state."
+    },
+    {
+      "id": 6,
+      "yoruba": "Ọmọ náà ń sùn",
+      "english": "The child is sleeping",
+      "trap_word": "sùn",
+      "trap_tones": "low",
+      "wrong_readings": [
+        {"word": "sún", "tones": "high", "meaning": "to move/push"},
+        {"word": "sun", "tones": "mid", "meaning": "to burn/roast"}
+      ],
+      "real_world_failure": "Childcare context: 'child is sleeping' vs 'child is burning' is alarmingly different."
+    },
+    {
+      "id": 7,
+      "yoruba": "Mo fẹ́ kọ́ èdè Yorùbá",
+      "english": "I want to learn Yoruba",
+      "trap_word": "kọ́",
+      "trap_tones": "high",
+      "wrong_readings": [
+        {"word": "kọ", "tones": "mid", "meaning": "to refuse / to write"},
+        {"word": "kò", "tones": "low", "meaning": "no / negation"}
+      ],
+      "real_world_failure": "Intent shifts from 'want to learn' to 'want to refuse' or 'no Yoruba' — totally inverts meaning."
+    },
+    {
+      "id": 8,
+      "yoruba": "Bàbá mi máa wá lónìí",
+      "english": "My father will come today",
+      "trap_word": "wá",
+      "trap_tones": "high",
+      "wrong_readings": [
+        {"word": "wa", "tones": "mid", "meaning": "we / our"},
+        {"word": "wà", "tones": "low", "meaning": "to be / exists"}
+      ],
+      "real_world_failure": "Voice scheduling assistant: 'father will come today' vs 'father exists today' — semantic nonsense."
+    },
+    {
+      "id": 9,
+      "yoruba": "Ó ti ọkọ̀ mi run",
+      "english": "He destroyed my vehicle",
+      "trap_word": "ọkọ̀",
+      "trap_tones": "low-low",
+      "wrong_readings": [
+        {"word": "ọkọ", "tones": "mid-mid", "meaning": "husband — would imply 'destroyed my husband'"}
+      ],
+      "real_world_failure": "Insurance / legal voice agent: vehicle damage report vs spousal harm report — catastrophic misroute."
+    },
+    {
+      "id": 10,
+      "yoruba": "Mo gbé apò náà sí orí tábìlì",
+      "english": "I put the bag on the table",
+      "trap_word": "apò",
+      "trap_tones": "mid-low",
+      "wrong_readings": [
+        {"word": "apo", "tones": "mid-mid", "meaning": "a different word (storage container)"},
+        {"word": "àpò", "tones": "low-low", "meaning": "pocket"}
+      ],
+      "real_world_failure": "Inventory or shopping voice agent: bag vs pocket changes physical context."
+    },
+    {
+      "id": 11,
+      "yoruba": "Ìyá mi ti dé",
+      "english": "My mother has arrived",
+      "trap_word": "ìyá",
+      "trap_tones": "low-high",
+      "wrong_readings": [
+        {"word": "iyá", "tones": "mid-high", "meaning": "suffering / hardship"}
+      ],
+      "real_world_failure": "Voice agent: 'my mother arrived' vs 'my suffering arrived' — emotionally inverted, devastating in a wellness or family context."
+    },
+    {
+      "id": 12,
+      "yoruba": "Ó pa eku ńlá kan",
+      "english": "He killed a large rat",
+      "trap_word": "pa",
+      "trap_tones": "mid",
+      "wrong_readings": [
+        {"word": "pà", "tones": "low", "meaning": "to dispense / share out"},
+        {"word": "pá", "tones": "high", "meaning": "bald"}
+      ],
+      "real_world_failure": "Pest control voice command vs sharing-food command vs descriptive (bald rat) — wildly different actions."
+    },
+    {
+      "id": 13,
+      "yoruba": "Owó náà ti pé",
+      "english": "The money is complete",
+      "trap_word": "owó",
+      "trap_tones": "mid-high",
+      "wrong_readings": [
+        {"word": "ọwọ́", "tones": "mid-high (different vowels)", "meaning": "hand"},
+        {"word": "ọ̀wọ̀", "tones": "low-low", "meaning": "honor"}
+      ],
+      "real_world_failure": "Banking / payment voice agent: 'money is complete' vs 'hand is complete' — payment system fails."
+    },
+    {
+      "id": 14,
+      "yoruba": "Mo fẹ́ jẹun báyìí",
+      "english": "I want to eat now",
+      "trap_word": "báyìí",
+      "trap_tones": "high-low-high",
+      "wrong_readings": [
+        {"word": "bayi", "tones": "mid-mid", "meaning": "this way / in this manner"}
+      ],
+      "real_world_failure": "Food ordering: 'I want to eat now' (temporal) vs 'I want to eat this way' (manner) — order ambiguity."
+    },
+    {
+      "id": 15,
+      "yoruba": "Ó ní ohùn dídùn",
+      "english": "He has a sweet voice",
+      "trap_word": "ohùn",
+      "trap_tones": "mid-low",
+      "wrong_readings": [
+        {"word": "ọhun", "tones": "different vowel", "meaning": "something / that thing"}
+      ],
+      "real_world_failure": "Voice review context: 'sweet voice' vs 'sweet thing' — reviews and feedback get distorted."
+    },
+    {
+      "id": 16,
+      "yoruba": "Ó ti rí àyè",
+      "english": "He has found space / opportunity",
+      "trap_word": "àyè",
+      "trap_tones": "low-low",
+      "wrong_readings": [
+        {"word": "ayé", "tones": "mid-high", "meaning": "life / world"}
+      ],
+      "real_world_failure": "Scheduling vs existential statement — 'he found an opportunity' vs 'he found life'."
+    },
+    {
+      "id": 17,
+      "yoruba": "Bàbá mi máa lọ sí ọjà",
+      "english": "My father will go to the market",
+      "trap_word": "ọjà",
+      "trap_tones": "mid-low",
+      "wrong_readings": [
+        {"word": "ọjá", "tones": "mid-high", "meaning": "rope / belt / tying material"}
+      ],
+      "real_world_failure": "Voice assistant: market trip vs tying material — common everyday confusion in shopping context."
+    },
+    {
+      "id": 18,
+      "yoruba": "Mo gbọ́ ohùn rẹ",
+      "english": "I heard your voice",
+      "trap_word": "gbọ́",
+      "trap_tones": "high",
+      "wrong_readings": [
+        {"word": "gbó", "tones": "high (different)", "meaning": "to bark / rotten"},
+        {"word": "gbò", "tones": "low", "meaning": "different word"}
+      ],
+      "real_world_failure": "Communication context: 'I heard your voice' vs 'I rotted your voice' — phone call confirmations distorted."
+    },
+    {
+      "id": 19,
+      "yoruba": "Ó ra ìwé tuntun",
+      "english": "He bought a new book",
+      "trap_word": "ìwé",
+      "trap_tones": "low-high",
+      "wrong_readings": [
+        {"word": "iwé", "tones": "mid-high", "meaning": "a different word"}
+      ],
+      "real_world_failure": "E-commerce voice ordering: book vs unrelated item."
+    },
+    {
+      "id": 20,
+      "yoruba": "Inú mi dùn",
+      "english": "I am happy (lit: my inside is sweet)",
+      "trap_word": "dùn",
+      "trap_tones": "low",
+      "wrong_readings": [
+        {"word": "dún", "tones": "high", "meaning": "to make sound / ring"},
+        {"word": "dun", "tones": "mid", "meaning": "different word"}
+      ],
+      "real_world_failure": "Emotional voice journaling: 'I am happy' vs 'I am making sound' — sentiment detection breaks."
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "benchmark": "Tonal Preservation Rate v1",
+  "test_set_size": 18,
+  "test_set_source": "FLEURS Yoruba (google/fleurs, config yo_ng) — sentences with tonal minimal-pair words",
+  "models": {
+    "Whisper-large-v3": {
+      "tpr_percent": 0.0,
+      "high_tone_recall": 0.0,
+      "low_tone_recall": 0.0,
+      "total_sentences": 18,
+      "preserved_count": 0
+    },
+    "Nasari Yoruba STT (HypaAI)": {
+      "tpr_percent": 77.77777777777777,
+      "high_tone_recall": 87.91208791208791,
+      "low_tone_recall": 84.70588235294117,
+      "total_sentences": 18,
+      "preserved_count": 14
+    },
+    "SeamlessM4T v2 (Meta)": {
+      "tpr_percent": 11.11111111111111,
+      "high_tone_recall": 6.593406593406594,
+      "low_tone_recall": 4.705882352941177,
+      "total_sentences": 18,
+      "preserved_count": 2
+    }
+  },
+  "per_sentence_detail": {
+    "Whisper-large-v3": [
+      {
+        "id": "634",
+        "preserved": false,
+        "ground_truth": "Ọkùnrin náà yíò nílò láti gba ìdájọ́ ní àràọ̀tọ̀ tó bá jẹ́ wípé ó pàdánù kọ́kọ́rọ́ ọkọ̀ rẹ̀ tó sì jẹ́ wípé ọkọ̀ rẹ̀ ló ń gbìyànjú àti já wọ̀.",
+        "model_output": "Oko nwe, yu ni lu, latik ba itajo ni ara oto. Tu ba chewipi, ukwa danu kokoro okore. Tu si chewipi okore. Lum pinyonju asichawo."
+      },
+      {
+        "id": "1496",
+        "preserved": false,
+        "ground_truth": "Lóní déédé, owó ikẹ́ẹ̀kẹ́ yíò wà lórí àwọn ètò ẹ̀kọ́ wọ̀nyí.",
+        "model_output": "Lo ni dede, owo i keko, yo wa lori a owe tueko owo i."
+      },
+      {
+        "id": "608",
+        "preserved": false,
+        "ground_truth": "A ní ìrírí àkókò gẹ́gẹ́ bí ìṣẹ̀lẹ̀ tó ń ṣẹ̀ lẹ́sẹsẹ láti ọjọ́ iwájú wá sí àkókò yìí lọ sẹ́yìn.",
+        "model_output": "Ani vi akoko, gege bi ishe le, tun she le se se, la se oje waju, wasi akoko i, lo sen."
+      },
+      {
+        "id": "208",
+        "preserved": false,
+        "ground_truth": "Ojú ọjọ tí kò dára tó fa ìbọ́lẹ̀ pàjáwìrì náà lótú dínà ìwárí rẹ̀ náà.",
+        "model_output": "Koji ojotiko darato fai bole e pajawiri no, do tundi no igwari re no."
+      },
+      {
+        "id": "933",
+        "preserved": false,
+        "ground_truth": "Ìwé ìrìnnà àwọn akẹ́ẹ̀kọ́ má ń ní àlàkalẹ̀ tó dá yàtọ̀ sáwọn arìnrìn afẹ́ lásán àtàwọn ìwé ìrìnnà okoòwò.",
+        "model_output": "Iwi irina anwa keko mani alakali. Tudayatu, samu anwi mi afe lasa ata anwa iwi irina uku uwu."
+      },
+      {
+        "id": "709",
+        "preserved": false,
+        "ground_truth": "Wọn tó òkúta s’ẹ́gbẹ́ púpọ̀ ojú ọ̀nà náà àti pé níbi tó gajù okùn onírin pèsè réèlì ọwọ́ fún àtìlẹ́yìn.",
+        "model_output": "Wanto kuta sekbe pupo ojono nan atipe ni bito gadju okon nene pese re li awafon atile yin."
+      },
+      {
+        "id": "1435",
+        "preserved": false,
+        "ground_truth": "Ọ̀pọ̀lọpọ̀ àwọn kòkòrò ní àǹfàní láti ká ìyẹ́ apá won mọ́ ara.",
+        "model_output": "Opo lo pwa mwen kokoroni an fani la tika iye a pwa mwen mwen ara."
+      },
+      {
+        "id": "316",
+        "preserved": false,
+        "ground_truth": "Ẹ̀kọ́ ìgbàlódé fẹ̀sùn kàán fún ṣíṣàtẹ̀jáde ìpolówó tó pọ̀ nínu ọkọ̀ akérò láì gba àṣẹ tó sì parọ́ nípa síso pé òhun ní olùkọ́ Èdè gẹ̀ẹ́sì.",
+        "model_output": "Ekwa ikba lode fes ukon, fun shisha te jade ikbo luwo topo nino okwa kero la ikba ashetu tosi, tosi kwa ro nikba sisopwe onyo lukwa ide gesi."
+      },
+      {
+        "id": "1357",
+        "preserved": false,
+        "ground_truth": "Àwọn àkíyèsí ayé àtijó lọ́pòlọpọ̀ ìgbà kò ní ìwúlò lónìí, àti wípé wọn wà bi ilé ìkó iṣẹ́ ọnà sí tàbí àyè ikẹẹ̀kọ. .",
+        "model_output": "A wakie si a ye ati jolok bolok po iba kuni ulo loni ati mipe wawabi le iko ishe ono si tabi a ye ikeko."
+      },
+      {
+        "id": "829",
+        "preserved": false,
+        "ground_truth": "Ìmọ̀ràn náà gbèrò wípé àwọn arìnrìn-àjò kò ní jalè, kọjá àyè, kópa nínú ọjà lòdì sí òfin, tọrọ, tàbí lọ́ àwọn ènìyàn mìírànlọ́wọ́ gbà fún tí ara ẹni.",
+        "model_output": "Imano nan piro wibi, awen anu ya ju, konicha le, koja ayi, kopa nino oja lodi si yufi, tur toro, tabi lo awen nino, mino lo, bafun, tsi arani."
+      },
+      {
+        "id": "1249",
+        "preserved": false,
+        "ground_truth": "Tó bá jẹ́ wípé o ti pè fún ìwé ìrìnnà ojú òfúrufú àti iléègbé fọ́dún 2020 kí wọ́n tó kéde ìsúnsíwájú, o lè wà nípò ẹ̀tàn.",
+        "model_output": "Toba che wipe oti pe fun iwi i menen. Uju ufunfu ati li igwi Fodun 2020. Kinwa toki de isu siwaju uli wa nipu eten."
+      },
+      {
+        "id": "1265",
+        "preserved": false,
+        "ground_truth": "Láwọn orílẹ̀èdè tó ti gògè, kò wọ́pọ̀ láti gbọ́ pé wọ́n ń se àríwísí nípa ìpéye omi tàbí pé afára já lulẹ̀.",
+        "model_output": "La mon rile di toti gogi. Ko wakwa la tikbokwe mon shiari wi sinikwa ikpe yomi tabikpe a fara jalule."
+      },
+      {
+        "id": "574",
+        "preserved": false,
+        "ground_truth": "Ní àyè àtijọ́, àwọn ọmọ ogun ìjàlọ rìn ní alé wọ́n sí ma dúró láti sùn ní ojú mọmọ.",
+        "model_output": "Ni aya ti jo awo ma u gun i jalo, ni ni ale, wensi iman drula ti suni u ju mama."
+      },
+      {
+        "id": "117",
+        "preserved": false,
+        "ground_truth": "Àwọn onímọ̀ sáyẹnsì ti funra sí́ Enceladus gẹ́gẹ́ bí iṣẹ́ rẹ̀, o ṣe e ṣe kí o jẹ orísun fuhn Saturn's icy E ring.",
+        "model_output": "A wo nimo science iti funrasi enseladus gegebi ishere o sheshe kyo je oriso fun Saturn's IC e ring."
+      },
+      {
+        "id": "1075",
+        "preserved": false,
+        "ground_truth": "Àwọn amóhundára pé orísìírísìí, bí o bá sìní ẹ̀dùn, o lè se àgbéwò à ti ra omi nínú ìgò tí wọ́n ti lẹ̀ láti iléeṣẹ́ tó níyì.",
+        "model_output": "Awamu ndara akbe rishi-rishi, pio bashi ni edum, ule shi agbe wa ati rao mi, nino igoti wantile latile sheto niyi."
+      },
+      {
+        "id": "235",
+        "preserved": false,
+        "ground_truth": "“Gbogbo wa ló yà lẹ́nu,” lohun tí ìyá sọ.",
+        "model_output": "Mbubuwa lo yaleno, lonti yaso."
+      },
+      {
+        "id": "1452",
+        "preserved": false,
+        "ground_truth": "Ọ̀kan lára òpó ẹ̀sìn kìrìsìtíẹ́nì ni pé, ọrọ̀ gbọ́dọ̀ jẹ́ lílò láti fi mún ìyà àti ìṣẹ́ tán nílẹ̀ àti wípé àwọn owó ìjọ wà fún ìdí pàtàki náà.",
+        "model_output": "Okon nara okbu e sin kristyeni ni kwe oro bodo jelilo nati fi mun ishe ati i aton nile ati wi kwe a onwe jeno wa fun i di pata kino."
+      },
+      {
+        "id": "613",
+        "preserved": false,
+        "ground_truth": "A má n sába gba orin sílẹ̀ pẹ̀lú àwọn ẹ̀rọ ayára bí àṣá gíga ti a fi n lò láti ṣètò àti po àwọn ìró ohùn pọ̀.",
+        "model_output": "A man sabak ba unisi le kwe lu yo anwen ero ayarabi ya shagiga ti ya fin lu la ti sheto ati ku anwen ero o nkwo."
+      }
+    ],
+    "Nasari Yoruba STT (HypaAI)": [
+      {
+        "id": "634",
+        "preserved": false,
+        "ground_truth": "Ọkùnrin náà yíò nílò láti gba ìdájọ́ ní àràọ̀tọ̀ tó bá jẹ́ wípé ó pàdánù kọ́kọ́rọ́ ọkọ̀ rẹ̀ tó sì jẹ́ wípé ọkọ̀ rẹ̀ ló ń gbìyànjú àti já wọ̀.",
+        "model_output": "Ọkùnrin náà yóò nílò láti gba ìdájọ ní àrá ọ̀tọ̀ tó bá jẹ wípé ó pàdánù ọkọrọ ọkọ rẹ tó sì jẹ wípé ọkọ rẹ ló ń gbìyànjú àti jáwọ̀."
+      },
+      {
+        "id": "1496",
+        "preserved": true,
+        "ground_truth": "Lóní déédé, owó ikẹ́ẹ̀kẹ́ yíò wà lórí àwọn ètò ẹ̀kọ́ wọ̀nyí.",
+        "model_output": "Lónì déédé, owó ìkẹ́ẹ̀kọ̀ yóò wà lórí àwọn ètò ẹ̀kọ́ wọ̀nyí."
+      },
+      {
+        "id": "608",
+        "preserved": true,
+        "ground_truth": "A ní ìrírí àkókò gẹ́gẹ́ bí ìṣẹ̀lẹ̀ tó ń ṣẹ̀ lẹ́sẹsẹ láti ọjọ́ iwájú wá sí àkókò yìí lọ sẹ́yìn.",
+        "model_output": "A ní ìrírí àkókò gẹ́gẹ́ bí ìṣẹ̀lẹ̀ tó ń ṣẹ̀ lẹ́sẹ̀sẹ̀ láti ọjọ́ iwájú wá sí àkókò yìí lọ sẹ́yìn."
+      },
+      {
+        "id": "208",
+        "preserved": true,
+        "ground_truth": "Ojú ọjọ tí kò dára tó fa ìbọ́lẹ̀ pàjáwìrì náà lótú dínà ìwárí rẹ̀ náà.",
+        "model_output": "Ojú ọjọ́ tí kò dára tó fa ìbọ́lẹ̀ pàjàwìrì náà ló tún dín náà ìwárí rẹ̀ náà."
+      },
+      {
+        "id": "933",
+        "preserved": true,
+        "ground_truth": "Ìwé ìrìnnà àwọn akẹ́ẹ̀kọ́ má ń ní àlàkalẹ̀ tó dá yàtọ̀ sáwọn arìnrìn afẹ́ lásán àtàwọn ìwé ìrìnnà okoòwò.",
+        "model_output": "Ìwé ìrìnnà àwọn akẹ́kọ̀ọ́ ma ní àlàkalẹ̀ tó dáyàtò sáwọn arìnrìn afẹ́ lásán àtàwọn ìwé ìrìnnà oko owó."
+      },
+      {
+        "id": "709",
+        "preserved": false,
+        "ground_truth": "Wọn tó òkúta s’ẹ́gbẹ́ púpọ̀ ojú ọ̀nà náà àti pé níbi tó gajù okùn onírin pèsè réèlì ọwọ́ fún àtìlẹ́yìn.",
+        "model_output": "Won to ku ta se gbe pupo oju ona naa ati pe nibi to ga ju okonirin pese reli owo fun atileyi."
+      },
+      {
+        "id": "1435",
+        "preserved": true,
+        "ground_truth": "Ọ̀pọ̀lọpọ̀ àwọn kòkòrò ní àǹfàní láti ká ìyẹ́ apá won mọ́ ara.",
+        "model_output": "Ọ̀pọ̀lọpọ̀ àwọn kọ́kọ́rọ́ ni àǹfààní láti ká yìí apá wọn mọ́ ara."
+      },
+      {
+        "id": "316",
+        "preserved": true,
+        "ground_truth": "Ẹ̀kọ́ ìgbàlódé fẹ̀sùn kàán fún ṣíṣàtẹ̀jáde ìpolówó tó pọ̀ nínu ọkọ̀ akérò láì gba àṣẹ tó sì parọ́ nípa síso pé òhun ní olùkọ́ Èdè gẹ̀ẹ́sì.",
+        "model_output": "Ẹ̀kọ́ ìgbàlódé fẹ́sùn kan fún ṣíṣàtẹ̀jáde ìpolówó tó pọ̀ nínú ọkọ̀ akérò láìgbà àṣẹ tó sí ìparọ́ nípa sí sọ pé òun ni olùkọ́ èdè gẹ̀ẹ́sì."
+      },
+      {
+        "id": "1357",
+        "preserved": true,
+        "ground_truth": "Àwọn àkíyèsí ayé àtijó lọ́pòlọpọ̀ ìgbà kò ní ìwúlò lónìí, àti wípé wọn wà bi ilé ìkó iṣẹ́ ọnà sí tàbí àyè ikẹẹ̀kọ. .",
+        "model_output": "Àwọn àkíyèsí ayé àti jọ lọ́pọ̀lọpọ̀ ìgbà kò ní ìwúlò lónìí àti wípé wọ́n wà bí ilé ìkọ iṣẹ́ ọnà sí tàbí ààyè kẹ́kọ̀ọ́."
+      },
+      {
+        "id": "829",
+        "preserved": true,
+        "ground_truth": "Ìmọ̀ràn náà gbèrò wípé àwọn arìnrìn-àjò kò ní jalè, kọjá àyè, kópa nínú ọjà lòdì sí òfin, tọrọ, tàbí lọ́ àwọn ènìyàn mìírànlọ́wọ́ gbà fún tí ara ẹni.",
+        "model_output": "Ìmọ̀ràn náà gbé ìròwípé àwọn àrùn ìyàjò kò ní jálẹ̀ kọ̀já ayé kọ́pà nínú ọjà lòdì sí òfin tọ́rọ̀ tàbí lọ àwọn ènìyàn mìíràn lọ́wọ́ gbà fún ti ara ni."
+      },
+      {
+        "id": "1249",
+        "preserved": true,
+        "ground_truth": "Tó bá jẹ́ wípé o ti pè fún ìwé ìrìnnà ojú òfúrufú àti iléègbé fọ́dún 2020 kí wọ́n tó kéde ìsúnsíwájú, o lè wà nípò ẹ̀tàn.",
+        "model_output": "Tó bá jẹ́ wípé ó ti pẹ́ fún ìwé ìrìnrìn ojú òfúrufú àti ilé ìgbé fọdún 2020 kí wọ́n tó kéde ìṣúsíwájú o lè wá nípò ẹ̀tàn."
+      },
+      {
+        "id": "1265",
+        "preserved": true,
+        "ground_truth": "Láwọn orílẹ̀èdè tó ti gògè, kò wọ́pọ̀ láti gbọ́ pé wọ́n ń se àríwísí nípa ìpéye omi tàbí pé afára já lulẹ̀.",
+        "model_output": "Láwọn orílẹ̀ èdè tó ti gògè, kò wọ́pọ̀ láti gbọ́ pé wọ́n ń ṣe àríwísí nípa ìpéye omi tàbí pé a fárájá lulẹ̀."
+      },
+      {
+        "id": "574",
+        "preserved": true,
+        "ground_truth": "Ní àyè àtijọ́, àwọn ọmọ ogun ìjàlọ rìn ní alé wọ́n sí ma dúró láti sùn ní ojú mọmọ.",
+        "model_output": "Ní ayé àtijó, àwọn ọmọ ogun ìjà lọ rìn ní alẹ, wọn sì ń ma ń dúró láti sùn ní ojú mọmọ."
+      },
+      {
+        "id": "117",
+        "preserved": false,
+        "ground_truth": "Àwọn onímọ̀ sáyẹnsì ti funra sí́ Enceladus gẹ́gẹ́ bí iṣẹ́ rẹ̀, o ṣe e ṣe kí o jẹ orísun fuhn Saturn's icy E ring.",
+        "model_output": "Àwọn onímọ̀ sáyẹ́nsì ti fúnra sí Enceladus gẹ́gẹ́ bí i iṣẹ́ rẹ̀, o ṣeé ṣe kí ó jẹ́ oríṣò fún Saturn's icy E ring."
+      },
+      {
+        "id": "1075",
+        "preserved": true,
+        "ground_truth": "Àwọn amóhundára pé orísìírísìí, bí o bá sìní ẹ̀dùn, o lè se àgbéwò à ti ra omi nínú ìgò tí wọ́n ti lẹ̀ láti iléeṣẹ́ tó níyì.",
+        "model_output": "Àwọn amóhùn dára pé oríṣiríṣi, bí o bá ṣì ní ẹ̀dùn, o lè ṣe àgbéwò àti ra òmíì nínú ìgò tí wọ́n ti lẹ̀ láti lè iṣẹ́ tó ní yìí."
+      },
+      {
+        "id": "235",
+        "preserved": true,
+        "ground_truth": "“Gbogbo wa ló yà lẹ́nu,” lohun tí ìyá sọ.",
+        "model_output": "Gbogbo wa lo ya lẹ́nu ló ń tí ìyá sọ."
+      },
+      {
+        "id": "1452",
+        "preserved": true,
+        "ground_truth": "Ọ̀kan lára òpó ẹ̀sìn kìrìsìtíẹ́nì ni pé, ọrọ̀ gbọ́dọ̀ jẹ́ lílò láti fi mún ìyà àti ìṣẹ́ tán nílẹ̀ àti wípé àwọn owó ìjọ wà fún ìdí pàtàki náà.",
+        "model_output": "Ọkàn lára òpó ẹ̀sìn Kristíẹ́ni ni pé ọ̀rọ̀ gbọ́dọ̀ jẹ́ lílò láti fi mú iṣẹ́ àti ìyàtán nílẹ̀ àti wípé àwọn owó ìjọ náà wà fún ìdí pàtàkì náà."
+      },
+      {
+        "id": "613",
+        "preserved": false,
+        "ground_truth": "A má n sába gba orin sílẹ̀ pẹ̀lú àwọn ẹ̀rọ ayára bí àṣá gíga ti a fi n lò láti ṣètò àti po àwọn ìró ohùn pọ̀.",
+        "model_output": "Ama n saba gba orin silẹ pẹ̀lú awọn ẹ̀rọ ayara bi aṣagiga ti a fi n lo lati ṣètò ati po awọn iro ohun pọ̀."
+      }
+    ],
+    "SeamlessM4T v2 (Meta)": [
+      {
+        "id": "634",
+        "preserved": false,
+        "ground_truth": "Ọkùnrin náà yíò nílò láti gba ìdájọ́ ní àràọ̀tọ̀ tó bá jẹ́ wípé ó pàdánù kọ́kọ́rọ́ ọkọ̀ rẹ̀ tó sì jẹ́ wípé ọkọ̀ rẹ̀ ló ń gbìyànjú àti já wọ̀.",
+        "model_output": "Ọkọ naa yoo nilo lati gba idajọ ni ara oto to ba jẹ wipe o padanu kokoro ọkọ rẹ to si jẹ wipe ọkọ rẹ lo n gbiyanju ati jawọ"
+      },
+      {
+        "id": "1496",
+        "preserved": false,
+        "ground_truth": "Lóní déédé, owó ikẹ́ẹ̀kẹ́ yíò wà lórí àwọn ètò ẹ̀kọ́ wọ̀nyí.",
+        "model_output": "loni deede, owo ikẹkọ yoo wa lori awọn eto ẹkọ wọnyi."
+      },
+      {
+        "id": "608",
+        "preserved": false,
+        "ground_truth": "A ní ìrírí àkókò gẹ́gẹ́ bí ìṣẹ̀lẹ̀ tó ń ṣẹ̀ lẹ́sẹsẹ láti ọjọ́ iwájú wá sí àkókò yìí lọ sẹ́yìn.",
+        "model_output": "a ni iriri akoko gẹgẹbi iṣẹlẹ to n ṣẹ lẹsẹsẹ lati ọjọ iwaju wa si akoko yii lọ sẹhin."
+      },
+      {
+        "id": "208",
+        "preserved": false,
+        "ground_truth": "Ojú ọjọ tí kò dára tó fa ìbọ́lẹ̀ pàjáwìrì náà lótú dínà ìwárí rẹ̀ náà.",
+        "model_output": "oju ojo ti ko dara to fa ibalẹ pajawiri naa lo tun dina iwari re na."
+      },
+      {
+        "id": "933",
+        "preserved": false,
+        "ground_truth": "Ìwé ìrìnnà àwọn akẹ́ẹ̀kọ́ má ń ní àlàkalẹ̀ tó dá yàtọ̀ sáwọn arìnrìn afẹ́ lásán àtàwọn ìwé ìrìnnà okoòwò.",
+        "model_output": "iwe irinna awọn akẹkọ maa ni alakale to yatọ si awọn aririn afelasa ati awọn iwe irinna oko owo."
+      },
+      {
+        "id": "709",
+        "preserved": false,
+        "ground_truth": "Wọn tó òkúta s’ẹ́gbẹ́ púpọ̀ ojú ọ̀nà náà àti pé níbi tó gajù okùn onírin pèsè réèlì ọwọ́ fún àtìlẹ́yìn.",
+        "model_output": "wọn to okuta sẹgbẹ pupọ oju-ọna naa, ati pe nibi to ga ju okun irin pese relii ọwọ fun atilẹyin."
+      },
+      {
+        "id": "1435",
+        "preserved": false,
+        "ground_truth": "Ọ̀pọ̀lọpọ̀ àwọn kòkòrò ní àǹfàní láti ká ìyẹ́ apá won mọ́ ara.",
+        "model_output": "Ọpọlọpọ awọn kokoro ni anfani lati ka iye apa wọn mọ ara."
+      },
+      {
+        "id": "316",
+        "preserved": false,
+        "ground_truth": "Ẹ̀kọ́ ìgbàlódé fẹ̀sùn kàán fún ṣíṣàtẹ̀jáde ìpolówó tó pọ̀ nínu ọkọ̀ akérò láì gba àṣẹ tó sì parọ́ nípa síso pé òhun ní olùkọ́ Èdè gẹ̀ẹ́sì.",
+        "model_output": "Ẹkọ igbalode fèsun kan fun sisatẹjade ipolowo to pọ ninu ọkọ akero lai gba aṣẹ to tọsi, to si parọ nipa sisọ pe oun ni olukọ ede Gẹẹsi."
+      },
+      {
+        "id": "1357",
+        "preserved": false,
+        "ground_truth": "Àwọn àkíyèsí ayé àtijó lọ́pòlọpọ̀ ìgbà kò ní ìwúlò lónìí, àti wípé wọn wà bi ilé ìkó iṣẹ́ ọnà sí tàbí àyè ikẹẹ̀kọ. .",
+        "model_output": "awọn akiyesi aye atijọ lọpọlọpọ igba ko ni iwulo loni ati pe wọn wa bi ile-iwe iṣẹ-ọnà si tabi aaye ikẹkọ."
+      },
+      {
+        "id": "829",
+        "preserved": false,
+        "ground_truth": "Ìmọ̀ràn náà gbèrò wípé àwọn arìnrìn-àjò kò ní jalè, kọjá àyè, kópa nínú ọjà lòdì sí òfin, tọrọ, tàbí lọ́ àwọn ènìyàn mìírànlọ́wọ́ gbà fún tí ara ẹni.",
+        "model_output": "imọran naa gbero wipe awọn arinrin ajo ko ni le kọja aaye kopa ninu ọja lodi si ofin, tu tọrọ tabi lo awọn eniyan miiran lọwọ gba fun ti ara ẹni."
+      },
+      {
+        "id": "1249",
+        "preserved": false,
+        "ground_truth": "Tó bá jẹ́ wípé o ti pè fún ìwé ìrìnnà ojú òfúrufú àti iléègbé fọ́dún 2020 kí wọ́n tó kéde ìsúnsíwájú, o lè wà nípò ẹ̀tàn.",
+        "model_output": "To ba je wipe o ti pẹ fun iwe irinajo oju-ofurufu ati ile-iwifun fodu twenty twenty ki won to kede isun siwaju o le wa nipo etan"
+      },
+      {
+        "id": "1265",
+        "preserved": true,
+        "ground_truth": "Láwọn orílẹ̀èdè tó ti gògè, kò wọ́pọ̀ láti gbọ́ pé wọ́n ń se àríwísí nípa ìpéye omi tàbí pé afára já lulẹ̀.",
+        "model_output": "Láwọn orílẹ̀-èdè tó ti gòge, kò wọ́pọ̀ láti gbọ́ pé wọ́n ń ṣe aríwísí nípa ìpè omi tàbí pé afárá já lulẹ̀."
+      },
+      {
+        "id": "574",
+        "preserved": false,
+        "ground_truth": "Ní àyè àtijọ́, àwọn ọmọ ogun ìjàlọ rìn ní alé wọ́n sí ma dúró láti sùn ní ojú mọmọ.",
+        "model_output": "ni aye atijọ, awọn ọmọ ogun ija lọ rin ni alẹ wọn si maa n duro lati sun ni ojumanma."
+      },
+      {
+        "id": "117",
+        "preserved": true,
+        "ground_truth": "Àwọn onímọ̀ sáyẹnsì ti funra sí́ Enceladus gẹ́gẹ́ bí iṣẹ́ rẹ̀, o ṣe e ṣe kí o jẹ orísun fuhn Saturn's icy E ring.",
+        "model_output": "awọn onimọ-jinlẹ ti fura si Enceladus gẹgẹbi iṣẹ rẹ, o ṣee ṣe ki o jẹ orisun fun Saturn's I C E Ring."
+      },
+      {
+        "id": "1075",
+        "preserved": false,
+        "ground_truth": "Àwọn amóhundára pé orísìírísìí, bí o bá sìní ẹ̀dùn, o lè se àgbéwò à ti ra omi nínú ìgò tí wọ́n ti lẹ̀ láti iléeṣẹ́ tó níyì.",
+        "model_output": "Awon omo ohun dara pe orisirisi, bi o ba si ni ẹdun o le se agbewọ ati raomi ninu igo ti won ti le lati ile ise to niyi."
+      },
+      {
+        "id": "235",
+        "preserved": false,
+        "ground_truth": "“Gbogbo wa ló yà lẹ́nu,” lohun tí ìyá sọ.",
+        "model_output": "gbogbo wa lo ya lenu lohun ti iya sọ."
+      },
+      {
+        "id": "1452",
+        "preserved": false,
+        "ground_truth": "Ọ̀kan lára òpó ẹ̀sìn kìrìsìtíẹ́nì ni pé, ọrọ̀ gbọ́dọ̀ jẹ́ lílò láti fi mún ìyà àti ìṣẹ́ tán nílẹ̀ àti wípé àwọn owó ìjọ wà fún ìdí pàtàki náà.",
+        "model_output": "Ọkan lara opo ẹsin Kristieni ni pe ọrọ gbọdọ jẹ lilo lati fi mu iṣẹ ati iyatọ lile ati pe awọn owo ijọ naa wa fun idi pataki naa."
+      },
+      {
+        "id": "613",
+        "preserved": false,
+        "ground_truth": "A má n sába gba orin sílẹ̀ pẹ̀lú àwọn ẹ̀rọ ayára bí àṣá gíga ti a fi n lò láti ṣètò àti po àwọn ìró ohùn pọ̀.",
+        "model_output": "a maa n ṣaba gba orin silẹ pẹlu awọn ẹrọ ayara bi aṣa giga, ti a fi n lo lati ṣeto ati po awọn iro ohunpo."
+      }
+    ]
+  }
+}

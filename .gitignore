@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Secrets — never commit
+.env
+.env.*
+hf_token.txt
+*.key
+*.pem
+
+# Large intermediate artifacts that can be regenerated
+results/hero_v_*.png
+!results/hero_v_27.png
+
+# Model caches
+.cache/
+huggingface/
+.huggingface/
